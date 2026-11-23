@@ -11,3 +11,10 @@
 *.jpg binary
 *.mp4 binary
 *.ico binary
+
+# Benchmark isolation: keep reference solutions and benchmark notes out of
+# `git archive` copies used for agent trials (faust-bench/harness/run_trial.sh).
+HANDOFF.md export-ignore
+knowledge/faust-* export-ignore
+projects/code-faust export-ignore
+workspace/*code-faust* export-ignore
