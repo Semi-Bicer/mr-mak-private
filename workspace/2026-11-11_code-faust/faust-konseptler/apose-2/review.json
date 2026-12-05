@@ -1,0 +1,18 @@
+{
+  "image": "assets/01-e6fc923dd5.png",
+  "verdict": "partial: arms now in an A shape with palms toward the camera, plate still on the correct eye, white background; but body and head are still about 30 degrees turned and the feet keep the v4 angles, so it is NOT a strict front A-pose sheet",
+  "requested": {
+    "arms_about_45_degrees_palms_forward": "pass",
+    "plate_on_image_left_eye_other_eye_plain": "pass",
+    "mechanical_arm_on_image_left": "pass",
+    "pure_white_background_no_ground_shadow": "pass",
+    "identity_costume_mechanical_limbs_preserved": "pass",
+    "strict_front_body_and_head": "fail",
+    "equal_shoulders": "fail",
+    "feet_equal_angle_toes_forward": "fail"
+  },
+  "preserved": [
+    "v6 design, plate, costume, mechanical limbs"
+  ],
+  "next": "karar uygulandı: katı önden sayfa elde edilemedi, modelleme 3/4 referansla (bu görsel ana, v6 yedek) yapılacak; başka deneme yok"
+}

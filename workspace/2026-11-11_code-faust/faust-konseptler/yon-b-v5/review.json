@@ -1,0 +1,18 @@
+{
+  "image": "assets/01-5dfd6c8dc1.png",
+  "verdict": "fail: monocle ended up on the wrong eye (image right) for the third time; plate is on the correct eye; output is a landscape two-panel composite instead of a single faithful edit (aspect_ratio 'auto' with three references was a setup mistake)",
+  "requested": {
+    "telescope_and_old_plate_removed": "pass",
+    "plate_on_image_left_eye": "pass",
+    "human_eye_visible_in_plate_aperture": "pass",
+    "monocle_on_image_left_eye_in_front_of_plate": "fail",
+    "monocle_points_forward_compact": "pass",
+    "same_pose_camera_framing_single_image": "fail",
+    "moustache_small_and_plain": "partial",
+    "costume_and_mechanical_limbs_preserved": "partial"
+  },
+  "preserved": [
+    "costume and mechanical limbs roughly, hair, beard"
+  ],
+  "next": "kullanıcı kararı: A-poz sayfasını monoklsüz (yalnızca plaka) üret ya da bir kez daha 3:4 ile dene"
+}

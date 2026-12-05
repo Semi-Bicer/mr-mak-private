@@ -1,0 +1,17 @@
+{
+  "image": "assets/01-febe0b108b.png",
+  "verdict": "partial: design faithful to the reference, but the reference sheet bled into the top quarter (title, TIER II drawing, compass, ink stains) and the view is a slight 3/4, not dead-on; not usable as a strict front without cleanup",
+  "requested": {
+    "design_faithful_to_reference": "pass",
+    "amber_lens_four_clamp_arms_dials": "pass",
+    "two_loupes_on_right": "pass",
+    "leather_harness_brass_hardware": "pass",
+    "plain_white_background": "fail",
+    "no_text_or_sheet_elements": "fail",
+    "strict_dead_on_front": "fail",
+    "short_cut_off_straps": "partial",
+    "faint_contact_shadow_only": "partial"
+  },
+  "preserved": [],
+  "next": "side and back to use cropped reference (main 3/4 view, Tier II profile) instead of the whole sheet; front redo needs a new approval"
+}

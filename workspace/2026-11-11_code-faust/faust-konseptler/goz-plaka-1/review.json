@@ -1,0 +1,19 @@
+{
+  "image": "assets/01-ea68584033.png",
+  "verdict": "pass: clean white background, no text, three strict views, exactly three strap anchors, empty socket opening with raised collar, nose-bridge notch and brow arch read well; minor: inner studs do not line up with the front rivets, back view reads as a deep bowl",
+  "requested": {
+    "three_views_one_row_same_scale": "pass",
+    "plain_white_background": "pass",
+    "no_text_or_labels": "pass",
+    "exactly_three_strap_anchors_12_9_6": "pass",
+    "empty_opening_with_raised_collar": "pass",
+    "brow_arch_nose_notch_temple_end": "pass",
+    "blackened_iron_edge_band_and_rivets": "pass",
+    "back_view_inner_face_leather_liner": "pass",
+    "inner_studs_match_front_rivets": "partial"
+  },
+  "preserved": [
+    "brass, iron, rivet and D-ring style of the tool"
+  ],
+  "next": "assembly view (2/2) uses this sheet and the tool reference crop"
+}

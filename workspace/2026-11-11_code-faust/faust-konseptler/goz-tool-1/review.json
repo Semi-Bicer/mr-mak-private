@@ -1,0 +1,16 @@
+{
+  "image": "assets/01-24860ac8c5.png",
+  "verdict": "rejected by user: fal.ai text-to-image did not meet the request; user supplied their own reference sheet instead",
+  "requested": {
+    "three_views_one_row_same_scale": "pass",
+    "plain_white_background": "pass",
+    "compact_closed_module": "pass",
+    "bayonet_mount_three_lugs": "pass",
+    "lens_no_glow": "pass",
+    "nested_telescoping_segments_readable": "fail",
+    "no_text_or_labels": "fail",
+    "faint_contact_shadow_only": "partial"
+  },
+  "preserved": [],
+  "next": "yerine referans tabanlı üç görsel üretildi (goz-tool-2-on, goz-tool-2-yan, goz-tool-2-arka)"
+}

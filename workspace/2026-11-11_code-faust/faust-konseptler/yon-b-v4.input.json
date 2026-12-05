@@ -1,0 +1,10 @@
+{
+  "prompt": "Keep the exact same character, pose, camera, framing, proportions, costume, colours, linework, painterly style, mechanical right arm and legs, human left arm, goggles, tools, plain light-grey background and lighting. Change ONLY these three things. (1) Move the mechanical telescope eye implant to his RIGHT eye, which is the eye on the LEFT side of the image; his left eye, on the right side of the image, becomes a normal human eye with no metal on that side of the face. The brass plate stays riveted to the brow and cheekbone around the right eye socket. (2) Make the telescope compact: a short, collapsed telescoping brass tube roughly as long as his nose, pointing straight forward out of the eye socket toward the viewer (foreshortened), not sideways. (3) Make the moustache clearly smaller and tidier: still dark grey and waxed, with only a modest upward curl at the tips, no spirals, and not wider than his face.",
+  "image_urls": [
+    "https://v3b.fal.media/files/b/0ab20193/iidkeOYVLnllGl43napPS_01-049365ab20.png"
+  ],
+  "aspect_ratio": "auto",
+  "resolution": "2K",
+  "num_images": 1,
+  "output_format": "png"
+}

@@ -1,0 +1,151 @@
+{
+  "format": "mrmak-card",
+  "version": 1,
+  "template": "research",
+  "title": "Faust — Oyun Tasarım Dökümanı (GDD)",
+  "summary": "Spirit Studios · Oyun Tasarım Dökümanı, Aşama 1–6. Kaynak: Obsidian › My CS Vault › 40_Projeler › Code-Faust › *Faust Project GDD.docx*.\n\nBu kart belgenin dolu bölümlerini taşır. Şablonun açıklama satırları, boş alanlar ve şablon örnekleri aktarılmadı; ekip isimleri ve roller özel bilgi olduğu için bilerek aktarılmadı. 16.10.2026 tarihli hikâye güncellemeleri ilgili girdilere işlendi.\n\n**Durumlar:** `review` = dolu, `in-progress` = kısmen dolu, `idea` = henüz yazılmamış.\n\n**Karar (11.11.2026):** Tuş atamalarında GDD ve Pakt Sistemi esas alınır (`E` = Ayin II, `F` = NPC etkileşimi). Bkz. *Ana mekanikler ve tuş atamaları*.",
+  "items": [
+    {
+      "id": "neden",
+      "title": "Neden bu oyunu yapıyoruz?",
+      "body": "Edebiyatta önemli yere sahip olan Faust eserini interaktif düzeyde internet dünyasına entegre etmek için bu oyunu yapmak istiyoruz.",
+      "status": "review"
+    },
+    {
+      "id": "ad-ve-pitch",
+      "title": "Ad ve kısa açıklama (elevator pitch)",
+      "body": "**Geçici/son ad:** Faust\n\n**Kısa açıklama:** Dünyevi her türlü ilimi vakfetmiş bir bilgenin, şeytanla güç üzerine anlaşma yapması üzerine bir oyun.",
+      "status": "review"
+    },
+    {
+      "id": "referanslar",
+      "title": "İlham ve referanslar",
+      "body": "- **The Faust Experience** — soundtrack\n- **Faust kitabı** — oyunun hikâyesi\n- **Faust oyunu (1999 yapımı; yukarıdaki firmanın oyunu)** — sonradan keşfettik; grafikleri bu şekilde yapılabilir, gerici bir yapısı var, hatta korku türüne de biraz daha kayılabilir\n- **Thief in the Dark** — soundtrack (lore'un kavranması için mutlaka dinlenmeli)\n- **Hades**\n- **Faust senfonisi** — müzikler için\n- **Faust isimli kitaplar**",
+      "status": "review",
+      "url": "https://www.youtube.com/watch?v=RNq9W0Br8Lg",
+      "linkLabel": "Thief in the Dark — soundtrack"
+    },
+    {
+      "id": "kanca",
+      "title": "Kanca (hook)",
+      "body": "- **Oyuncu kim / ne yapıyor:** Faust olarak kötücül düşmanlarla savaşıyor; şeytanla yaptığımız anlaşmalarla güçlenip yeteneklerimizi çeşitlendiriyoruz.\n- **Hikâye nerede geçiyor:** Steampunk gotik bir şehirde.\n- **Bu oyunu özel kılan ne:** Melankolik temayı, psikolojik unsurlarla, Faust temasında ilgi çekici bir rogue-lite döngüsünde sunmamız.",
+      "status": "review"
+    },
+    {
+      "id": "tur-ve-ton",
+      "title": "Tür, stil ve ton",
+      "body": "- **Tür ve yaklaşım:** İzometrik bakış açılı rogue-lite.\n- **Duygusal ton:** Dram.\n- **Ton ve deneyim:** Yüksek tempolu, melankolik, çizgi roman çizimleriyle … *(GDD'de cümle yarım kalmış)*",
+      "status": "in-progress"
+    },
+    {
+      "id": "hedef-kitle",
+      "title": "Hedef kitle ve platform",
+      "body": "- **Yaş:** 16 yaş üzeri.\n- **Pazar:** Öncelikli olarak Avrupa ve Doğu Asya.\n- **Oynama sıklığı:** Hedeflenen pazarın ekran süresine eşit.\n- **İlgi:** Türün sevenleri. Referans: Hades, Ravenswatch, Shape of Dreams, The Binding of Isaac: Rebirth. Rogue-lite türünü sevenlerin bu oyunu da sevmesi beklenir.\n- **Platform:** PC. İlerleyen süreçte, gelişime bağlı olarak farklı platformlar düşünülebilir.",
+      "status": "review"
+    },
+    {
+      "id": "cekirdek",
+      "title": "Çekirdek eylem ve oynanış döngüsü",
+      "body": "**Temel yapı:** Dövüşle ilerleme odaklı; ölümle birlikte ilerleme başa sarılır.\n\n**Deneyimi ne yönlendiriyor:** Oyuncunun kabiliyeti, çevresel etkenler ve rastgele belirlenen yetenekler. Oyuncu belli bir tempo içinde düşmanları yenip ilerlemeye çalışır.\n\n**Oyuncu her zaman ne yapıyor:** Hareket ve etkileşim hâlinde. Daha çok dövüş odaklı bir oyun olduğu için kaçınma, saldırı ve gelişim döngüsünü gerçekleştirir.\n\n**Oynanış döngüsü:** Ekranda farklı saldırı tipleriyle saldıran düşmanlara hasar vermeye çalışırken onlardan kaçınıyoruz. Farklı oynanış çeşitlerine zorlayan, tur odaklı gelişimlerle ve kalıcı gelişimlerle oyuncuyu destekliyoruz.",
+      "status": "review"
+    },
+    {
+      "id": "hedefler",
+      "title": "Hedefler ve ilerleme",
+      "body": "- Aşama aşama (stage stage) ilerleme; rogue-lite türünde.\n- İnşa etme gibi kalıcı obje koyma eylemleri **olmayacak**. Puzzle **olmayacak**.\n- **Oyuncunun hedefi:** yaratık kesmek, upgrade yapmak.",
+      "status": "review"
+    },
+    {
+      "id": "basarisizlik",
+      "title": "Başarısızlık koşulları",
+      "body": "Oyuncu hasar yerse canı azalır. Canının bitmesi ölüm demektir. Oyun biter ve yeniden başlar.\n\n**Hikâye dokümanına göre (16.10.2026):** Mephisto'nun sağladığı geçiş bedeni Faust'u bu ara yolda ölümsüz kılar. Faust öldüğünde laboratuvara döner ve yeni run oradan başlar; run içindeki geçici güçler (paktlar dahil) silinir, hub'da alınanlar kalır.",
+      "status": "review"
+    },
+    {
+      "id": "tekrar-oynanabilirlik",
+      "title": "Tekrar oynanabilirlik",
+      "body": "Oynanışı değiştiren eventler var. Tür hikâyeden çok oynanış üzerine kurulu olduğu için major bir değişiklik denebilir. Alternatif sonlar eklenebilir … *(GDD'de cümle yarım kalmış)*",
+      "status": "in-progress"
+    },
+    {
+      "id": "anlati",
+      "title": "Ana anlatı çizgisi ve yapı",
+      "body": "Ana anlatı çizgisi **Hikâye** sekmesinde (GDD'de ek-1 olarak anılıyor).\n\n**Anlatı yapısı:** Hades ve benzeri türün oyunları.\n\n**Hikâye dokümanına göre (16.10.2026):** Yapı iki perdeden oluşur. 1. Perde'de Faust Cehennem'in rütbelerini alttan yukarı (Şövalye, Başkan, Kont…) iblislerle savaşarak çıkar ve perde Prens Sytry'nin pazarlığıyla biter. 2. Perde'de Cennet Cehennem'i işgal eder ve melekler ile iblisler birlikte düşman olur. Dönüm noktaları kalıcıdır: ölüp baştan başlamak bu olayları tekrarlatmaz.",
+      "status": "review"
+    },
+    {
+      "id": "tema",
+      "title": "Ana tema",
+      "body": "- **Tema:** Ortaçağ brutalizmi, gotik.\n- **Duygu:** Kasvet, melankoni.\n- **Hissiyat:** \"overengineered smth\" *(GDD'deki ifade)*",
+      "status": "in-progress"
+    },
+    {
+      "id": "karakterler",
+      "title": "Ana ve ikincil karakterler",
+      "body": "- **Ana karakter:** FAUST\n- **İkincil karakterler:** Mephistopheles (Mefistofeles), Wagner\n\nGDD'de karakter ayrıntıları yazılmamış; hikâye belgesinde var. Bkz. **Hikâye** ve **Karakterler** sekmeleri.",
+      "status": "in-progress"
+    },
+    {
+      "id": "dunya",
+      "title": "Dünya ve çevre",
+      "body": "**Güncel karar (16.10.2026):** Oyun steampunk gotik bir şehirde geçer (kanca bölümüyle aynı). Görsel referanslar: **Arcane** (Riot Games) ve **Bloodborne** (FromSoftware).\n\n**Hava:** Genel olarak Baltık-İskandinav havası; yani kapalı ve kasvetli. Edinburgh veya Seven Sisters gibi Britanya şehirleri de örnek alınabilir; bazı binalarda taş mimari.\n\n**Önceki fikir (tarihçe):** Ortaçağ kuzey Almanya'da geçmesi. Kültürel öge olarak birincil Nord ve Minos-Milet miti baz alınacaktı; kültürel etkileşim de göz önüne alınarak dünya kültürlerinin ögelerinden ve mitlerinden yararlanılacaktı. Kültür, mit ve hava notları yeni şehir için kullanılmaya devam edebilir.",
+      "status": "review"
+    },
+    {
+      "id": "ana-mekanikler",
+      "title": "Ana mekanikler ve tuş atamaları",
+      "body": "**Karar (11.11.2026): Tuş atamalarında GDD ve Pakt Sistemi esas alınır.** `E` ikinci yetenektir (Ayin II), NPC etkileşimi `F` tuşundadır. *(Unity prototipinde `E` şu an etkileşim için kullanılıyor; wand sistemi değiştirilirken güncellenecek.)*\n\n| # | Eylem | Tuş |\n|---|---|---|\n| 01 | Yürüme + dash | `W` `A` `S` `D` + `Boşluk` |\n| 02 | Basit vuruş + özel saldırı | Sol tık (tek tık) + sağ tık (basılı tutarak) |\n| 03 | Yetenekler (2 yetenek ataması) | `Q` ve `E` |\n| 04 | Simple craft | `Ctrl` + `WASD` |\n| 05 | Kullanılabilir eşya slotları | `1` ve `2` |\n| 06 | Run'ı resetleme (yalnızca geçici özellikler silinir, hub'dan alınanlar kalır) | — |\n| 07 | Oyunu durdurma | `Esc` |\n\nGDD'de bu liste \"tuş atamaları örnektir\" notuyla yazılmıştı; yukarıdaki karar ile referans şema olarak kabul edildi.",
+      "status": "review"
+    },
+    {
+      "id": "ikincil-mekanikler",
+      "title": "İkincil mekanikler (hub)",
+      "body": "- **NPC etkileşim tuşu:** `F`.\n- Hub mekanikleri run'lar arasında yer alır (upgrade ve benzeri geliştirme noktaları). Laboratuvar akışı için **Pakt Sistemi** sekmesine bakın.\n\nGDD'de bu bölümün devamı yazılmamış.",
+      "status": "in-progress"
+    },
+    {
+      "id": "ilerleme",
+      "title": "İlerleme sistemleri",
+      "body": "- Koşullarla ilerleme (roguelike).\n- Level sistemi + hikâye.",
+      "status": "in-progress"
+    },
+    {
+      "id": "derinlestirme",
+      "title": "Derinleştirme sistemleri",
+      "body": "Mevsimler ve hava durumu, bekleme süresi olan beceriler, üretim ve craft sistemi, astroloji (burç) ve astronomi sistemi. *(Astroloji, Pakt Sistemi'nde Stolas'a bağlanır.)*",
+      "status": "in-progress"
+    },
+    {
+      "id": "pakt-ozeti",
+      "title": "Pakt sistemi (özet)",
+      "body": "Ayrıntılı tasarım **Pakt Sistemi** sekmesinde. Bu girdi GDD'deki özetidir.\n\n**Teklif akışı:** Her oda bir teklifle biter. Oyuncu bir sonraki kapıyı üzerindeki mühre (sigil) göre seçer, odayı temizler ve o kapının patronu üç kart sunar. Reddetmek her zaman dördüncü seçenektir. Kapı seçimi kararın yarısıdır (Hades'teki gibi); mühürlü bir kapı, elit bir dövüş ve daha güçlü bir teklif demektir.\n\n**Şeytan paktı:** Oyunun tamamında var. Anında ve güçlü bir güç verir; bedeli Lanet mührüdür (1-3), üst kademe paktlarda ek bir dezavantaj da gelir. Sesi iblisindir, noter Mephisto'dur.\n\n**Melek lütfu:** Yalnızca 2. Perde'den itibaren var. Yemin tutuldukça büyüyen bir güç verir; bedeli bu run boyunca bozulmaması gereken bir kuraldır (ör. \"canın asla yarının altına düşmesin\"). Yemin bozulursa lütuf bir sonraki tapınağa kadar söner. Arkada Metatron'un çanı duyulur.\n\n**Ret:** Her zaman var. Hurda ve küçük bir mekanik geliştirme verir; bedeli geri çevrilen güçtür. Ruhun beyinden ibaret olduğuna inanan bilim insanının yolu budur ve Faust'un kendi iç sesiyle konuşur.\n\n**Patronlar:** 1. Perde'de yalnızca iblisler teklif verir: Furcas (Şövalye, karşı saldırı ve parry), Marbas (Başkan, biriken çürüme hasarı), Malphas (Başkan, taret ve tuzaklar), Furfur (Kont, düşmanlar arasında zincirlenen şimşek), Andras (Markiz, düşmanları birbirine düşürme) ve Stolas (Prens, takımyıldız buffları; astroloji sistemine bağlanır). Melekler 2. Perde'de, Cennet Cehennem'i işgal ettiğinde gelir: Raphael (şifa ve kalkan), Uriel (kutsal ateş), Azrael (yaralı düşmanları infaz) ve Raguel (saldıranı cezalandırma). Mikail ve Gabriel asla teklif vermez; hikâyedeki gibi yargıç ve boss olarak kalırlar. Sytry ve Beleth havuza girmez, onların teklifleri hikâye anlarıdır.\n\n**Kademeler ve slotlar:** Kartlar Cehennem'in rütbelerine göre kademelenir: alt kademe (1 mühür, her katta), orta kademe (2 mühür, ilk Başkan öldükten sonra) ve üst kademe (3 mühür, ilk Kont öldükten sonra, geri dönüşün olmadığı nokta). Paktlar kontrollere bağlanır ve her slota bir pakt girer: basit vuruş (sol tık), özel saldırı (sağ tık), Q ve E yetenekleri, dash (boşluk) ve sınırsız pasifler. Dolu bir slot için gelen teklif bir takas kararıdır. İki iblisin paktı birlikte ikili bir pakt açabilir. 2. Perde'den itibaren bir şeytan paktı ile bir melek lütfu birlikte bir sapkınlık (heresy) açabilir: en güçlü kademedir, 3 mühür ekler ve tüm aktif yeminleri bozar.\n\n**Lanet (Damnation):** Her şeytan mührü, run boyunca süren bir Lanet göstergesini doldurur. Lanet yükseldikçe Cehennem'in üst rütbeleri Faust'u daha erken fark eder ve avlar. 5, 10 ve 15 mühürdeki eşikler daha yüksek bir pakt kademesi açar ve run'a bir avcı ya da lanet ekler. 2. Perde'de melekler çok lanetlenmiş bir Faust'a daha az lütuf sunar; Raphael bir paktı kaldırma karşılığında mühür silebilir. Ret Lanet'i sabit tutar. Lanet hikâyenin iki sonunu değiştirmez; iki son şimdilik sabittir.\n\n**Run'lar arasında, laboratuvarda:** Mephisto'nun defteri imzalanan her paktı kaydeder ve o patronun hikâye satırlarını açar. Bir rütbenin patronları, Faust o rütbeden bir lordu bir kez öldürdükten sonra havuza girer. Mühür mumu, seçilen bir patronun teklifini ilk odada garanti eder. Retlerden gelen hurda Wagner'in tezgahında craft sistemine girer: 1 ve 2 tuşları için kullanılabilir eşyalar ve Faust'un mekanik kolu ve bacakları için kalıcı geliştirmeler.",
+      "status": "review"
+    },
+    {
+      "id": "arayuz",
+      "title": "Arayüz ve etkileşim",
+      "body": "1. **Etkileşim:** Tuşlarla (keybind).\n2. **HUD:** Var. Oyuncunun ability cooldown, can, minimap vb. statlarını kontrol edebileceği göstergeler olacak.\n3. **Görsellik / SFX:** SFX'ler yalnızca oyuncu deneyimini zenginleştirmek için kullanılacak; oynanışı etkileyen bir rolleri olmayacak.\n4. **Menüler:** Oynanış sırasında oynanışı etkileyen menü yok; run'lar arasında upgrade ve benzeri, hub'da yer alan geliştirme noktalarında bulunacak.\n5. **Kamera:** İzometrik bakış açısı.",
+      "status": "review"
+    },
+    {
+      "id": "motor",
+      "title": "Oyun motoru",
+      "body": "**Unity.** Başlangıçta Unreal Engine düşünülmüştü; kurulumda yaşanan sıkıntılar, geliştirme sürecinde karşılaşılma ihtimali olan problemler ve motorun genel olarak optimize çalışmaması nedeniyle Unity'ye dönüş yapıldı. Takımda Unity konusunda bilgi sahibi insanlar ve süreç içinde öğrenecek insanlar bulunuyor.",
+      "status": "review"
+    },
+    {
+      "id": "ekip-kapsam",
+      "title": "Ekip, sınırlamalar ve monetization",
+      "body": "- **Ekip ve roller:** Özel bilgi içerdiği için bilerek bu karta aktarılmadı (Obsidian'daki GDD'de var).\n- **Sınırlamalar ve zorluklar:** GDD'de doldurulmamış (şablon örnekleri kalmış).\n- **Monetization:** GDD'de net bir karar yazılmamış.",
+      "status": "idea"
+    },
+    {
+      "id": "moodboard",
+      "title": "Moodboard ve asset listesi",
+      "body": "Moodboard Milanote'ta tutuluyor (bağlantı bu girdide). Moodboard'u üretim süreci boyunca güncelleyin.\n\n**Asset listesi kategorileri** (GDD'de henüz doldurulmamış): görsel; ses; font ve tipografi; komut dosyaları ve eklentiler; oyun referansı; teknik referans.",
+      "status": "idea",
+      "url": "https://app.milanote.com/1WC07O1keIeGc7?p=6nUyITpOdA9",
+      "linkLabel": "Faust moodboard (Milanote)"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "image": "assets/01-049365ab20.png",
+  "verdict": "mandatory fixes met; soft deviations remain; awaiting user approval",
+  "mandatory_pass": [
+    "mekanik kol karakterin sağ kolunda",
+    "mercek yüze entegre",
+    "düz fon",
+    "kıvrık bıyık"
+  ],
+  "soft": [
+    "teleskop görselin sağındaki gözde (prompt: sağ göz)",
+    "teleskop yanlara doğru uzanıyor",
+    "bıyık büyük/karikatürize",
+    "ifade somurtkan",
+    "gözlük boyunda",
+    "yapı zayıf"
+  ],
+  "next": "kullanıcı onayı bekleniyor; onaylanmazsa hedefli düzenleme (yalnızca teleskop yönü/göz tarafı)"
+}

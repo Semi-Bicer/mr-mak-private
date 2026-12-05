@@ -1,0 +1,19 @@
+{
+  "image": "assets/01-c96f490111.png",
+  "verdict": "partial: moustache ok, telescope shorter but not compact, eye side and direction unchanged; awaiting user decision",
+  "requested": {
+    "moustache_smaller": "pass",
+    "telescope_compact": "partial",
+    "telescope_right_eye": "fail",
+    "telescope_forward": "fail"
+  },
+  "preserved": [
+    "pose",
+    "camera",
+    "costume",
+    "mechanical right arm and legs",
+    "human left arm",
+    "plain background"
+  ],
+  "next": "kullanıcı kararı: v4'ü kabul / mekanik gözü ayrı tool yap / elle düzelt"
+}

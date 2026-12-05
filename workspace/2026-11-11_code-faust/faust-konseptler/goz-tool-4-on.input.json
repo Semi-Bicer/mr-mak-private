@@ -1,0 +1,10 @@
+{
+  "prompt": "Edit image 1. Keep EVERYTHING exactly the same: the same monocle device, the same strict dead-on front view, the same amber lens, the same concentric blackened-iron and brass rings, the same radial clamp arms, knurled wheel, dials and thumb screws, the same two swing-away loupes on the right with the same arms, the same colours, the same hand-painted ink-outlined style, the same pure white background, the same framing, size and soft shadow. Change ONLY the strap lugs. The device must end up with exactly THREE strap lugs, each a small brass tab holding a rectangular brass D-ring with a short dark brown stitched leather strap stub cut off cleanly: one at the top (12 o'clock) and one at the bottom (6 o'clock), both already present and left exactly as they are, and one at the left (9 o'clock) on the outer rim, vertically centred, built exactly like the top and bottom lugs. REMOVE completely the lugs, D-rings and strap stubs at about 10 o'clock, 8 o'clock, 2 o'clock and 4 o'clock, if any: leave plain clean rim there. The upper loupe's glass must be clear, with no strap, lug or buckle visible through it. Make no other change. No text, no letters, no labels, no paper texture, no grey background, no glow.",
+  "image_urls": [
+    "https://v3b.fal.media/files/b/0ab205f2/qNcfyX-VP-8lTnGMxYG0b_01-df771e198f.png"
+  ],
+  "aspect_ratio": "4:3",
+  "resolution": "2K",
+  "num_images": 1,
+  "output_format": "png"
+}

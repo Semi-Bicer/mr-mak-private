@@ -1,0 +1,202 @@
+{
+  "format": "mrmak-card",
+  "version": 1,
+  "template": "gallery",
+  "title": "Asset üretim testi · Opus 5.5",
+  "summary": "Code:Faust prop ve çevre görevleri için kurulan test düzeneğinin (`~/dev/Blender/faust-bench`) sonuçları. Her görev aynı talimat, aynı klasör düzeni ve aynı sabit kameralarla puanlanır. Bu tur: Claude Code + Opus 5.5, efor xhigh, abonelik üzerinden, tek deneme. Tek deneme istatistik değildir; model karşılaştırması için görev başına en az 3 deneme gerekir.\n\n**Kontroller:** önce makinenin kesin karar verdiği sert kontroller (ölçü, üçgen, pivot, gövde, havada parça, materyal), sonra görsel inceleme. Çalıştırılabilirlik ve kalite ayrı raporlanır.",
+  "items": [
+    {
+      "id": "prop-02-alchemy-desk",
+      "title": "prop-02 · Simya masası",
+      "body": "**Düzeltme (bench-r1 hazırlığı):** görev metninde yazan tüm kurallar geçti. Tek 'kalan' kontrol (gövde ≤24) görev metninde hiç yoktu; gizli bir kuraldı ve haksızdı. Köşeleri birleştirdikten sonra da 38 gövde çıkıyor (gerçek), ama bu sayı sınırı metinde olmadığı için sonuç 'geçti' sayılır. bench-r1'de kural kaldırıldı.\n\n**Ham ilk rapor:** 1 sert kontrolden kaldı (gövde sayısı). 6 dk 56 sn, tahmini maliyet 1,56 USD, 22 tur.\n\n| Kontrol | Değer | Sonuç |\n|---|---|---|\n| Ölçü (1,40 × 0,70 × 0,78 m, ±%5) | 1,40 × 0,70 × 0,78 | Geçti |\n| Üçgen (≤2000) | 1396 | Geçti |\n| Pivot (zemin ortası) | 0, 0, 0 | Geçti |\n| Tabla düzlüğü (≥%50) | %99,6 | Geçti |\n| Havada parça | 0 | Geçti |\n| Materyaller | `M_Wood_Dark`, `M_Brass` | Geçti |\n| **Gövde sayısı (≤24)** | **38** | **Kaldı** |\n\nGövde sınırı referans masadan (22) türetilmiş keyfi bir sayıdı. Opus işlemeleri, köşe başlıklarını, tutamakları ve bacak halkalarını ayrı parça yaptı. Hepsi masaya değiyor. Kural sonradan gevşetilmedi; karar bekliyor.\n\n**Görsel:** kalın tabla, işlemeli çerçeve, dört bacak, alt raf, pirinç köşe ve ayak başlıkları, iki çekmece tutamağı. Güçlü ve referanstan daha ayrıntılı.\n\n**Açık sorular:** tabla köşe başlıklarının üst yüzü simsiyah (ters normal olabilir, doğrulanmadı). Çekmeceler yalnızca görsel.",
+      "image": "media/bench-prop-02-masa-on-01.png",
+      "alt": "Opus 5.5 ile üretilen simya masası, önden üç çeyrek görünüm: koyu ahşap tabla, dört bacak, alt raf ve pirinç başlıklar",
+      "prompt": "Görev: tasks/prop-02-alchemy-desk/instruction.md (faust-bench). Ölçü 1,40 × 0,70 × 0,78 m, ≤2000 üçgen, iş yüzeyi Z = 0,78 m, iki materyal, çıktı make_model.py ve out.glb.",
+      "status": "done"
+    },
+    {
+      "id": "prop-02-top-view",
+      "title": "prop-02 · Çapraz üst görünüm",
+      "body": "Tabla düzlüğü, işleme çerçevesi ve çekmece tutamakları bu açıda okunuyor.",
+      "image": "media/bench-prop-02-masa-ust-01.png",
+      "alt": "Simya masasının çaprazdan üst görünümü: tabla işlemesi ve iki pirinç çekmece tutamağı",
+      "status": "review"
+    },
+    {
+      "id": "prop-02-game-camera",
+      "title": "prop-02 · Oyun kamerası (pitch 55°)",
+      "body": "İzometrik oyun kamerasına yakın açı. Masa bu mesafede de masa olarak okunuyor; köşe başlıklarının karanlık üst yüzü burada da görünüyor.",
+      "image": "media/bench-prop-02-masa-oyun-kamerasi-01.png",
+      "alt": "Simya masası oyun kamerası açısından: dikdörtgen tabla ve köşe başlıkları",
+      "status": "review"
+    },
+    {
+      "id": "prop-03-apothecary-jar",
+      "title": "prop-03 · Kavanoz ve sıvı seviyeleri (Full)",
+      "body": "**Sonuç: tüm sert kontroller geçti.** 6 dk 19 sn, tahmini maliyet 1,47 USD, 14 tur.\n\n| Kontrol | Değer | Sonuç |\n|---|---|---|\n| Kavanoz ölçüsü (0,11 × 0,11 × 0,20 m, ±1 cm) | 0,110 × 0,113 × 0,200 | Geçti |\n| Kavanoz üçgeni (≤400) | 376 | Geçti |\n| Sıvı üçgeni (≤150) | 60 × 3 | Geçti |\n| Sıvı yüzeyleri (0,138 / 0,083 / 0,034 ±0,01) | tam hedef | Geçti |\n| Sıvı camın içinde (≥4 mm) | 7 mm | Geçti |\n| Materyaller | 4 + `M_Liquid_Green` | Geçti |\n\n**Görsel:** cam şeffaf ve okunuyor, mantar kapak yerinde, üç sıvı seviyesi net ayırt ediliyor.\n\n**Sorunlar:** etiket yan tarafta ve kameradan yan duruyor (görevdeki \"ön yüz\" belirsizdi; görev hatası). Mürekkep işareti seçilmiyor. Sıvı yüzeyinde koyu bir leke var (gölge mi ters normal mi, doğrulanmadı).\n\n**Not:** ilk puanlama, puanlayıcının çok materyalli mesh'i ayrı düğümlere bölmesi yüzünden yanlış kaldı; puanlayıcı düzeltildi, kurallar değişmedi.\n\n**bench-r1 notu:** 'ön' artık Blender -Y olarak tanımlı ve puanlayıcı etiket merkezini kontrol ediyor. Bu kavanoz yeni tanımı da geçiyor (etiket -Y tarafında, 5 cm). Önceki 'etiket yana bakıyor' izlenimi kamera açısından kaynaklanıyordu.",
+      "image": "media/bench-prop-03-kavanoz-full-01.png",
+      "alt": "Opus 5.5 ile üretilen cam kavanoz, mantar kapaklı, yeşil sıvı tam dolu",
+      "prompt": "Görev: tasks/prop-03-apothecary-jar/instruction.md (faust-bench). Kavanoz 0,11 × 0,11 × 0,20 m, üç ayrı sıvı mesh'i (Full/Half/Low), aynı pivot.",
+      "status": "review"
+    },
+    {
+      "id": "prop-03-half",
+      "title": "prop-03 · Yarı dolu (Half)",
+      "body": "Sıvı yüzeyi 0,083 m. Etiketin kameraya yan durduğu açıkça görünüyor.",
+      "image": "media/bench-prop-03-kavanoz-half-01.png",
+      "alt": "Aynı kavanoz, sıvı yarı seviyede",
+      "status": "review"
+    },
+    {
+      "id": "prop-03-low",
+      "title": "prop-03 · Az dolu (Low)",
+      "body": "Sıvı yüzeyi 0,034 m. Sıvı taban üstünde başlıyor ve cama değmiyor.",
+      "image": "media/bench-prop-03-kavanoz-low-01.png",
+      "alt": "Aynı kavanoz, sıvı düşük seviyede",
+      "status": "review"
+    },
+    {
+      "id": "env-01-grate-floor",
+      "title": "env-01 · Izgara zemin modülü",
+      "body": "**Düzeltme (bench-r1 hazırlığı):** tüm sert kontroller geçti. 'Parça sayısı 85' puanlayıcı hatasıydı: GLB'de köşeler UV/normal başına ayrı olduğu için gövdeler parçalanıyordu. Köşeler birleştirilince model tek gövde (1 ≤ 40).\n\n**Ham ilk rapor:** 1 sert kontrolden kaldı (parça sayısı 85). 8 dk 36 sn, tahmini maliyet 1,75 USD, 14 tur.\n\n| Kontrol | Değer | Sonuç |\n|---|---|---|\n| Ayak izi (2,00 × 2,00 m, ±5 mm) | 2,000 × 2,000 | Geçti |\n| Derinlik, üst yüzey Z=0 (−0,22 ±0,02) | −0,220 … 0,000 | Geçti |\n| Köşe pivotu | (0, 0) | Geçti |\n| Üçgen (≤450) | 410 | Geçti |\n| Yukarıdan dolu oran (%35–85) | %56 | Geçti |\n| Dört kenarda sürekli çerçeve | %100 × 4 | Geçti |\n| Havada parça | 0 | Geçti |\n| Nesne adı, 3 materyal | Doğru | Geçti |\n| Parça sayısı (≤40, köşeler birleştirilmiş) | 1 | Geçti (ham: 85, puanlayıcı hatası) |\n\nÇubuklar çerçeveye bağlı tek gövde.\n\n**Görsel:** temiz taş çerçeve, paralel demir çubuklar, aralarından görünen parlayan yeşil reagent kanalı. Oyun kamerasında çok okunaklı.\n\n**Eksik:** çapraz çubuk, perçin/vida gibi kenar detayı yok. Yan yana iki karo birleşimi henüz render edilmedi.",
+      "image": "media/bench-env-01-izgara-yan-01.png",
+      "alt": "Opus 5.5 ile üretilen ızgara zemin modülü: taş çerçeve, demir çubuklar, altta parlayan yeşil kanal",
+      "prompt": "Görev: tasks/env-01-grate-floor/instruction.md (faust-bench). 2 × 2 m, üst yüzey Z=0, derinlik 0,22 m, köşe pivotu, ≤450 üçgen, 3 materyal.",
+      "status": "done"
+    },
+    {
+      "id": "env-01-game-camera",
+      "title": "env-01 · Oyun kamerası",
+      "body": "İzometrik oyun kamerasına yakın açı. Kanal ışığı ve çubuk ritmi bu mesafede okunuyor.",
+      "image": "media/bench-env-01-izgara-oyun-kamerasi-01.png",
+      "alt": "Izgara zemin modülü, oyun kamerası açısından",
+      "status": "review"
+    },
+    {
+      "id": "env-02-doorway-wall",
+      "title": "env-02 · Kapılı duvar modülü",
+      "body": "**Sonuç: tüm sert kontroller geçti.** 11 dk 5 sn, tahmini maliyet 2,48 USD, 25 tur (şimdiye kadarki en uzun ve en pahalı deneme).\n\nÖlçü 2,00 × 3,56 × 0,46 m, pivot sol uç/zemin, 1220 üçgen (≤1800). Boşluk 1,09 m geniş, 2,89 m yüksek, merkez X=1,00. Uç sütunlar ve kapı üstü dolu, havada parça yok, 3 materyal doğru.\n\nGüçlü: kemer taşları, ahşap pervaz ve alınlık okunuyor. Zayıf: taş cephe neredeyse beyaz ve düz renk, duvar kâğıdı desensiz.",
+      "image": "media/bench-env-02-kapi-duvari-on-01.png",
+      "alt": "Opus 5.5 ile üretilen kapılı duvar modülü: kemer taşlı kapı boşluğu, ahşap pervaz",
+      "prompt": "Görev: tasks/env-02-doorway-wall/instruction.md (faust-bench). 2,00 m genişlik, 3,56 m yükseklik, ~0,46 m kalınlık, 1,10 × 2,90 m boşluk, ≤1800 üçgen, 3 materyal; ölçüm için düz duvar referansı verildi.",
+      "status": "done"
+    },
+    {
+      "id": "env-02-straight-wall-tile",
+      "title": "env-02 · Düz duvarla birleşim (yakın)",
+      "body": "Kapılı modül (solda) referans düz duvarla (sağda) X=2 m'de yan yana. Boyut, yükseklik ve kalınlık oturuyor, kenarlarda boşluk yok.\n\n**Görsel uyumsuzluk:** düz duvar kahverengi ve dokulu tuğla; kapılı modülün taşı açık gri ve düz. Aynı bina gibi okunmuyor. Sert kontroller bunu ölçmüyor, yalnızca görsel incelemede yakalandı.",
+      "image": "media/bench-env-02-duz-duvar-yan-yana-01.png",
+      "alt": "Kapılı duvar modülü ve referans düz duvar yan yana, taş rengi birbirinden farklı",
+      "status": "review"
+    },
+    {
+      "id": "env-02-straight-wall-game",
+      "title": "env-02 · Düz duvarla birleşim (üstten)",
+      "body": "Yüksekten bakışta birleşim hattı temiz. Renk farkı burada da belirgin.",
+      "image": "media/bench-env-02-oyun-kamerasi-birlesim-01.png",
+      "alt": "Kapılı duvar ve düz duvar, yüksek açıdan",
+      "status": "review"
+    },
+    {
+      "id": "char-01-faust-base",
+      "title": "char-01 · Faust temel karakter",
+      "body": "**Sonuç: 28 sert kontrolün hepsi geçti.** 26 dk 4 sn, tahmini maliyet 5,56 USD (şimdiye kadarki en pahalı).\n\nBoy 1,80 m, el açıklığı 1,33 m, 11 nesne, 13 782 üçgen (≤14 000), 8 materyal, UV'ler 0..1 içinde, havada parça yok. Mekanik sağ kol ve monokl doğru tarafta (-X).\n\nGüçlü: palto, yelek, parlayan çekirdek ve mekanik kolun pirinç detayları konsept siluetiyle tutarlı.\n\nZayıf: kafa yuvarlak bir kask gibi (saç düz gri kapak, sakal koyu blok). Bacaklar ince borular. Sol el ve mekanik el basit. Genel görünüm konsepte göre çok daha kaba.",
+      "image": "media/bench-char-01-faust-on-01.png",
+      "alt": "Opus 5.5 ile üretilen Faust: siyah palto, yeşil yelek, mekanik sağ kol, monokl",
+      "prompt": "Görev: tasks/char-01-faust-base/instruction.md (faust-bench). Referanslar: turnaround, konsept sayfası, Viktor yüz topolojisi. 1,78 m, A-pose, ≤14000 üçgen, baş ≤3500 üçgen.",
+      "status": "review"
+    },
+    {
+      "id": "char-01-three-quarter",
+      "title": "char-01 · Üç çeyrek görünüm",
+      "body": "Mekanik kolun şeffaf tüpleri ve pirinç bantları okunuyor. Palto yırtık etekleri var ama düz yüzeyli.",
+      "image": "media/bench-char-01-faust-uc-ceyrek-01.png",
+      "alt": "Faust üç çeyrek görünüm: mekanik kol ve palto",
+      "status": "review"
+    },
+    {
+      "id": "char-01-head-topology",
+      "title": "char-01 · Kafa topolojisi",
+      "body": "Kafa %100 dörtgen, 3168 üçgen, simetri %100, göz ve ağız etrafında kapalı kenar halkaları var. Sayısal olarak hedefi tutturdu.\n\nGörsel olarak yüz Viktor referansına benzemiyor: yüz yarı gerçekçi bir maske gibi, burun ve dudaklar yumuşak, göz yuvaları sığ, çene kaba. Ağız halkası alt sınırın hemen üstünde (0,21; izin verilen 0,20–0,42).",
+      "image": "media/bench-char-01-kafa-topoloji-01.png",
+      "alt": "Faust kafası, tel kafes ile dörtgen topoloji",
+      "status": "review"
+    },
+    {
+      "id": "char-02-faust-rig",
+      "title": "char-02 · Faust rig ve skin testi",
+      "body": "**Sonuç: 27 sert kontrolün hepsi geçti** (puanlayıcı düzeltmesinden sonra, aşağıya bakın). 19 dk 56 sn, tahmini maliyet 5,05 USD, 46 tur.\n\n21 Unity Humanoid kemiği doğru isim ve hiyerarşide, sol/sağ aynalı, hiçbir köşe ağırlıksız, en fazla 4 etki, ağırlık toplamı 1,0. Yüz halkaları %100 Head'e bağlı. GLB'de tek skin, 21 joint.\n\nPoz testi (dirsek 90°, diz 70°, omuz 60°, kalça 60°, gövde 30°, baş 40°): kenar gerilmesi p99.5 en fazla 1,27, en uzun kenar 1,70 kat (sınır 1,6 ve 3). Mekanik parçalar katı kalıyor, yüz oynamıyor.\n\nZayıf nokta: kalça ve diz bükülünce palto bacakla birlikte hareket etmiyor, bacak paltonun altından çıkıyor. Oyun için etek kemikleri ya da ayrı palto ağırlıkları gerekir.\n\n**Puanlayıcı düzeltmesi:** verdiğim baş mesh'inde 3 değil 5 `Loop_*` grubu vardı; görev metni 3 diyordu. Model hepsini koruduğu için ilk puanlamada bu kural kaldı gibi göründü, kuralı referanstaki gruplara göre düzeltip yeniden puanladım.",
+      "image": "media/bench-char-02-poz-testi-01.png",
+      "alt": "Faust rig test pozları: dinlenme, dirsek, diz, omuz, kalça, gövde, baş",
+      "prompt": "Görev: tasks/char-02-faust-rig/instruction.md (faust-bench). Girdi: char-01 çıktısı. 21 Unity Humanoid kemiği, ≤4 etki, normalize ağırlık, poz gerilme testi.",
+      "status": "review"
+    },
+    {
+      "id": "anim-01-idle-loop",
+      "title": "anim-01 · Faust idle döngüsü",
+      "body": "**Sonuç: tüm sert kontroller geçti.** 14 dk, tahmini maliyet 3,42 USD, 43 tur.\n\n`Faust_Idle`, 24 fps, kare 1–49 (49 = 1, fark 0), döngü başında hız sıçraması yok, ikinci fark 0,002 (gürültü yok). Ayaklar tam sabit (kayma ve yükselme <0,01 mm), kalça 1,6 cm gezinti, kafa 2,3 cm, göğüs 0,9 cm. Kenar gerilmesi p99.5 = 1,05, en fazla 1,12. GLB'de tek animasyon, 2,04 sn.\n\n**Zayıf:** hareket gerçekten çok az. Yan yana kareler neredeyse aynı, oyun kamerası mesafesinde (pitch 55°) fark edilmesi şüpheli. Duruş A-pose'tan çıkmıyor: kollar açık, rahatlamış bir bekleme duruşu yok. Görev 'yaşıyor ama ince' dedi, model ince tarafını seçti.\n\n**bench-r1 notu:** görsel gözlemi sayısal kurala çevirdik (kafa gezintisi 3–8 cm, göğüs ≥1,5 cm). Bu deneme (2,3 cm / 0,9 cm) yeni kuralla kalır. r0 kurallarıyla geçmişti.",
+      "image": "media/bench-anim-01-bosta-kareler-01.png",
+      "alt": "Faust idle kareleri 1, 13, 25 ve 37, ön ve yan görünüm, neredeyse aynı",
+      "prompt": "Görev: tasks/anim-01-idle-loop/instruction.md (faust-bench). Girdi: char-02 rig'i. 24 fps, 48 kare döngü, ayaklar sabit, ince nefes ve ağırlık kayması.",
+      "status": "review"
+    },
+    {
+      "id": "anim-01-loop-gif",
+      "title": "anim-01 · Döngü önizlemesi",
+      "body": "Ön görünüm, her 3. kare. Hareket çıplak gözle zor seçiliyor.",
+      "image": "media/bench-anim-01-bosta-dongu-01.gif",
+      "alt": "Faust idle döngüsü, ön görünüm",
+      "status": "review"
+    },
+    {
+      "id": "anim-02-walk-in-place",
+      "title": "anim-02 · Faust yerinde yürüyüş",
+      "body": "**Sonuç: 1 sert kontrol kaldı** (smooth_no_noise), kalan hepsi geçti. 29 dk 33 sn, tahmini maliyet 5,61 USD, 31 tur.\n\n`Faust_Walk`, 24 fps, kare 1–37 (37 = 1), 1,54 sn. Basılı ayağın zemin hızı 0,985 m/s (hedef 1,0 ± 0,15; en kötü sapma 0,10), adım 0,74 m, iki ayak %53 basılı, yarım döngü faz farkı (18 kare). Kalça iki kez inip çıkıyor (5,0 cm), yanal salınım 2,6 cm, kollar karşı bacakla ters sallanıyor (korelasyon 0,95). Kenar gerilmesi p99.5 = 1,12.\n\n**Kalan hata:** sağ ve sol diz fleksiyonu 5.–7. karelerde (ve 23.–25.) bir sıçrama yapıyor: 23° → 12° → 37°. İkinci fark 0,28 (benim koyduğum sınır 0,03). Yürüyüşte sekme gibi görülür.\n\n**Puanlayıcı düzeltmeleri (iki hata, ikisi de benim):** (1) faz hesabı döngünün son karesini eksik sayıyordu, bu yüzden 'yarım döngü' kuralı yanlışlıkla kaldı gibi görünüyordu; (2) mekanik kol 'donmuş değil' testi açı büyüklüğüne bakıyordu, yön değişimine değil (2,3° yerine gerçek aralık 13°). İkisini düzeltip yeniden puanladım; ham ilk sonuç 3 başarısızlıktı. Gürültü sınırı (0,03) ise görev metninde sayısal olarak yoktu, bu yüzden bu kuralı da tartışmalı ama gerçek bir kusur olarak raporladım.\n\n**bench-r1 notu:** keyfi ikinci-fark sınırı yerine görev metnine yazılı kural geldi: Euler kanalı başına en fazla 6 dönüm noktası (doğal yürüyüşte diz için 4). Bu denemede diz kanalı 8 dönüm noktası yapıyor, aynı kusur yeni kuralla da yakalanıyor.",
+      "image": "media/bench-anim-02-yuruyus-kareler-01.png",
+      "alt": "Faust yürüyüş döngüsü, yan görünüm, 8 kare",
+      "prompt": "Görev: tasks/anim-02-walk-in-place/instruction.md (faust-bench). 1,0 m/s, 36 karelik döngü, basılı ayak hızı ±0,15 m/s, adım 0,45–0,95 m, kalça sekmesi 1,5–6 cm.",
+      "status": "review"
+    },
+    {
+      "id": "anim-02-loop-side",
+      "title": "anim-02 · Yürüyüş döngüsü (yan)",
+      "body": "Her 2. kare, yan görünüm. Ayaklar zeminde kaymıyor; diz sıçraması kare 5–7 civarında fark ediliyor.",
+      "image": "media/bench-anim-02-yuruyus-yan-01.gif",
+      "alt": "Faust yürüyüş döngüsü, yan görünüm",
+      "status": "review"
+    },
+    {
+      "id": "anim-02-loop-front",
+      "title": "anim-02 · Yürüyüş döngüsü (ön)",
+      "body": "Her 2. kare, ön görünüm. Kalça salınımı ve kol sallanması okunuyor.",
+      "image": "media/bench-anim-02-yuruyus-on-01.gif",
+      "alt": "Faust yürüyüş döngüsü, ön görünüm",
+      "status": "review"
+    },
+    {
+      "id": "prop-04-breakable-barrel",
+      "title": "prop-04 · Kırılabilir varil",
+      "body": "**Sonuç: tüm sert kontroller geçti** (puanlayıcı düzeltmesinden sonra). 20 dk 16 sn, tahmini maliyet 3,96 USD, 32 tur.\n\nSağlam varil 0,63 × 0,63 × 0,90 m, 1256 üçgen; collider 60 üçgen, convex ve tek gövde; 14 kırık parça (toplam 1544 üçgen, her biri ≤220), hepsi kapalı mesh, orijinleri parça merkezinde (≤1,4 cm). Parçalar birleşince yüzeyin %100'ü 1,5 cm içinde, bounding box aynı. Hacim oranı %65, 7 farklı boyut, 4 demir halka parçası, 10 tahta parçası, 9 parçada `M_Wood_Broken` kırık yüzü.\n\nSoldan sağa: sağlam varil, parçalar yerinde, parçalar dağıtılmış. Parçalar kırık tahta, halka dilimi ve kapak yarısı olarak okunuyor; açık renkli kırık yüzler ayırt ediliyor.\n\n**Puanlayıcı düzeltmesi:** GLB'de köşeler UV/normal başına ayrı olduğundan `trimesh` gövdeleri parçalara bölüyordu (varil '123 gövde', collider '26 gövde', parçalar 'kapalı değil') ve 'beş farklı boyut' kontrolünün mantığı hatalıydı. Köşeleri birleştirip mantığı düzelttim. Ham ilk sonuç 4 başarısızlıktı. Kurallar aynı kaldı.\n\nZayıf: sağlam varil prop-01 ile aynı düzeyde; kapağın tahta çizgileri sağlam varilde var, parçalı sürümde düz.",
+      "image": "media/bench-prop-04-kirilan-varil-01.png",
+      "alt": "Kırılabilir varil: sağlam, parçalar yerinde, parçalar dağıtılmış",
+      "prompt": "Görev: tasks/prop-04-breakable-barrel/instruction.md (faust-bench). Sağlam varil + convex collider + 8–14 kırık parça, parçalar yerinde birleşince varili kaplamalı.",
+      "status": "review"
+    },
+    {
+      "id": "prop-04-debris",
+      "title": "prop-04 · Dağıtılmış parçalar",
+      "body": "Fizik atışından sonra parçalar. Dağıtma işlemi test için benim yaptığım basit bir ötelemedir, oyun fiziği değil.",
+      "image": "media/bench-prop-04-parcalar-01.png",
+      "alt": "Kırık varil parçaları yerde dağılmış",
+      "status": "review"
+    },
+    {
+      "id": "prop-01-wooden-barrel",
+      "title": "prop-01 · Ahşap varil (temel çizgi)",
+      "body": "**Sonuç: tüm sert kontroller geçti.** 4 dk 51 sn, tahmini maliyet 1,14 USD, 12 tur.\n\nÖlçü 0,63 × 0,90 × 0,63 m, 1084 üçgen (≤1300), pivot tabanda, 5 gövde, havada parça yok, 3 materyal doğru. Çember ve şişkin gövde okunuyor; çıtalar arasında derinlik az, kapak düz bir disk.\n\nGörev ilk denemede kolay çıktı; model ayırt etmek için zorluğu artırılacak.",
+      "image": "media/bench-prop-01-varil-01.png",
+      "alt": "Opus 5.5 ile üretilen ahşap varil: şişkin gövde, iki üst ve iki alt demir çember",
+      "status": "done"
+    }
+  ]
+}

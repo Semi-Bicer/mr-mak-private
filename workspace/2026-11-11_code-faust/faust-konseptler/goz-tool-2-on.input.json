@@ -1,0 +1,10 @@
+{
+  "prompt": "The reference image is a concept sheet of \"Doctor Faust's tiered monocle goggle\", a modular multi-tiered mechanical ocular. Study the MAIN 3/4 VIEW in the upper-left of the reference closely and redraw THAT SAME DEVICE as a clean strict orthographic FRONT view: the camera looks dead-on straight down the lens axis, perfectly symmetric framing, no tilt, no perspective, no 3/4 angle. Keep the design exactly as in the reference: a domed barrel-shaped body built from many stacked concentric rings, alternating blackened-iron bands and polished aged-brass rings that step outward in tiers; a large convex amber-orange glass lens in a brass bezel at the centre, surrounded by an outer brass ring carrying four radial clamp arms with small knurled thumb screws; the knurled brass dials and small thumb screws on the rim; the two small round swing-away magnifying loupes (clear glass in thin brass rings on short brass arms) swung out beside the main lens on the RIGHT-hand side of the image, as in the reference; and the dark brown stitched leather harness straps with brass buckles and rectangular brass D-rings, anchored at the brass lugs on the left, top and bottom of the body, shown as short straps cut off cleanly (no head, no body). Same colours, same materials, same hand-painted ink-outlined concept-art style as the reference. Background: plain pure white, neutral flat even lighting, only a faint soft contact shadow. One single object, centred, filling about 80 percent of the frame. Do NOT copy the reference sheet layout: no paper texture, no ink stains, no grey parchment background, no title, no text, no labels, no callouts, no diagrams, no exploded parts, no cross-section, no compass symbol, no second view. No glow, no sparks, no steam.",
+  "image_urls": [
+    "https://v3b.fal.media/files/b/0ab2041a/SUtznsMOgSIzb-hmhqHCu_Gemini_Generated_Image.jpeg"
+  ],
+  "aspect_ratio": "4:3",
+  "resolution": "2K",
+  "num_images": 1,
+  "output_format": "png"
+}

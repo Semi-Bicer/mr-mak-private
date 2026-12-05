@@ -1,0 +1,69 @@
+{
+  "format": "mrmak-card",
+  "version": 1,
+  "template": "research",
+  "title": "Faust — Hikâye Kurgusu",
+  "summary": "Kaynak: *Faust Hikâye Kurgusu.docx*. Bu sekme olay akışını içerir; karakter görünümleri **Karakterler** sekmesindedir. Belgenin sonundaki kişisel not aktarılmadı. Metin kaynakta olduğu gibi bırakıldı; yalnızca açık yazım hataları düzeltildi.",
+  "items": [
+    {
+      "id": "acilis",
+      "title": "Açılış: başarısız felsefe taşı ve intihar eşiği",
+      "body": "Steampunk bir evrende Faust, Tanrıcılık oynamaya çalışan çılgın bir bilim insanıdır. Oluşturmaya çalıştığı felsefe taşı, sıvı hâlde robotlara gerçekten hayat verebileceğini umar. Fakat bir türlü başarılı olamaz.\n\nHer şeyi başarabilen Faust, bir türlü yoktan hayat var edemez. Bir gün kabusuna giren ruh, ona bunu asla başaramayacağını söyler. Hayatını tamamen bu projeye adadığı ve başarısızlığıyla yüzleşemediği için intihar etme kararı verir. Eline aldığı sıvı karışım, mekanik kalbini saniyeler içerisinde durdurabilecek bir enjeksiyondur.\n\nFakat bir şey onu durdurur. Küçükken hayatını kaybeden çocukluk aşkının portresi gözüne takılır. Çocukluğunda şehrini saran vebada hayatını kaybeden aşkından sonra kafayı tamamen Tanrıcılıkla bozmuştur. Eğer şu an intihar ederse ona kavuşmayacak, ona ihanet edeceğini düşünür. Aslında düşünmez. Ona bunu adeta bir ses fısıldar:",
+      "status": "review"
+    },
+    {
+      "id": "mephisto-gelisi",
+      "title": "Mephisto'nun gelişi ve teklif",
+      "body": "Hava kararır, şimşek çakar ve oda resmen karanlığa gömülür. Mum ışığının solgun aydınlatmasının ortaya çıkardığı tek şey o fotoğraf ve Faust'tur. Hemen arkasında bir figür belirir.\n\nMephisto, bir gölge gibi dumanların arasından var olur. Simsiyah bir figürdür. Yüzünün yarısını kapatan kemik beyazı maskenin ardında göz kısmı da siyahtır. Geniş şapkası, üzerinde püsküllü büyük kuş tüyleri ve siyah peleriniyle avangart bir tasarıma sahiptir. Uzun baklava detaylı kıyafetinin üst kısmındaki bordo püsküllü detayları onu hem bir soytarıya hem de bir soyluya benzetir.\n\nSakin, tüyler ürpertici soğukluğunda iğneleyici bir yapı vardır.\n\nMephisto, bu ölümlüyü Tanrı olabileceğine ikna etmek ister. Fakat Faust emindir ki bunu başaramaz. Mephisto'ysa onun bunu yapabileceğini, sadece yanlış yere baktığını söyler. Faust'a odadan zindana kadar eşlik eder. Zindan, Faust'un laboratuvarıdır. Orada bir sürü prototip, mekanik çalışması ve işleri yığılıdır. Koca cam fanuslarda(?) borulardan dönüp duran farklı yağ çeşitleri ve sıvılar vardır. Laboratuvarının en sonunda, duvarın orada aniden bir yer belirir. Mephisto, Faust'a bu yolun sonunda o biyomekanik sıvı için son elde etmesi gereken parçayı bulacağını söyler. Faust gerçekten bunu başarabilirse, karşılığında ona çocukluk aşkını geri verecek ve ruhunu alacaktır. Faust biyomekanik bir vücuda sahip olduğu için ruh konusunda aldırış etmez. Nihayet ruhun beyin olduğu kanaatine varmıştır. Zaten son parçayı elde edemeyeceğini düşünür ve kabul eder.\n\nFakat bilmediği bir şey vardır ki ruh, bu hikâyede en önemli şeydir. Ve beyinden ibaret değildir.",
+      "status": "review"
+    },
+    {
+      "id": "wagner-ve-plan",
+      "title": "Wagner ve Mephisto'nun asıl planı",
+      "body": "Faust'un yoldaşı Wagner, bedenini atıl bir şekilde hurdalıkta bulduğu ve mekanik parçalarla canlandırdığı bir yaşayan-ölüdür. Neredeyse tamamı mekaniktir. Her yerinden renkli sıvıların geçtiği borular gözükür. Wagner, Faust'u baba/rehber karışımı görür. Onun bu amacına karşılık çok daha karanlık işlere başvurmuştur. Mephisto'yu bizzat o çağırmış, ancak Faust'un malzemeleriyle bunu yapmıştır. Bu nedenle anlaşmayı yapması gereken Faust'tur. Fakat Faust'a açılan yolda kendisi uzun zamandır yol alıyordur. Şeytani tarikat üyesi diyebiliriz. Bu nedenle Faust yola çıktığında Wagner'ı ona yardımcı olacak malzemeleri ve belki birkaç ipucunu dillendirmek üzere yolda görebilir.\n\nWagner'ın yaptığı ritüel, şeytanın krallarına yönelik bir çalışmadır. Fakat hatalı yaptığının farkında değildir. Bu nedenle daha düşük rütbeden bir asker olan Mephisto gelmiştir. Kral gibi davranır. Ruhlardan bir ordu yapıp hiyerarşide yükselmeyi amaçlıyordur. Hiyerarşide yükselmesi için tek bir ruh kalmıştır. Faust'u özel kılan ise Tanrılaşmaya fazla yaklaşmış ruhun çok daha büyük bir araç için anahtar hâline getirilebilmesidir. Lanetlenmesi çok yakındır, bu da onu neredeyse düşmüş yapar. O konuma geldiğinde ruhunu alabilirse, ki amacı odur, Cehennem ötesine de çıkabilir. Ve çok daha güç için adeta kıyameti getirebilir. Prens olup en yüksektekini, Lucifer'ı tahtından etmek ister. Ve sonra da çok daha fazlasını.",
+      "status": "review"
+    },
+    {
+      "id": "yol-ve-hiyerarsi",
+      "title": "1. Perde: Cehennem'in rütbelerini tırmanmak",
+      "body": "Faust bu yolda Mephisto'nun onun önüne koyduğu, Cehennem haşereleri diye geçen ve önemi küçük yaratıklarla savaşacaktır. İlerlediği yol Cehennem'le Dünyamız arasında kalmış bir bölgedir. Bu nedenle orada yaşayan birisinin olması, Faust ilerledikçe başkalarının da onu fark etmesini sağlar.\n\nFaust'un neredeyse düşmüş olduğunu hisseden tek Mephisto olmayacaktır. Ortada neredeyse taht oyunları vardır. Cehennem'in katlarında kolayca hareket edebilenler yalnızca belli konumdakilerdir. Önemli konuma sahip olanlar Şövalyeler, Başkanlar, Kontlar, Markizler, Prensler, Dükler ve Krallar olarak ilerleyen hiyerarşi, Hükümdar ile sonlanır. Faust'u fark edenler bu sıranın en altından başlayacaktır.\n\nŞövalyeler Başkanlarını rahatsız etmeden önce kendileri mücadele etmek ister. Faust'a yenildiklerinde yiten ruh, Başkan tarafından hissedilir. Hiyerarşi birbirine bağlıdır. Faust'un ölümlü olduğunu fakat bir iblisin izini taşıdığını da hissederler. Diyaloglar savaş esnasında bu şekilde ilerler.\n\nFaust ilk Başkan'ı öldürdüğünde işlerin ciddiyeti biraz daha belli olur. Başkan Faust'un aklına musallat olur. Artık ilerledikçe kafasında çocukluk aşkının ona söylediği şeyleri duymaya başlar. Bunlar gerçek mi, hayal mi, anlayamaz. Sanki yaşıyor gibidir. Sesi olgun bir kadın gibi geliyordur. Fakat asıl ilk Kont öldüğünde Faust, artık geri dönüşün olmadığını anlar. Mephisto'nun oyununa gelmiştir. Sonunda başarılı olsa da olamasa da tek çaresi bu döngüde ilerlemektir. Onun tarafından sağlanan geçiş bedeni, bu ara yolda onu ölümsüz kılar. Mephisto'nun ihtiyacı olan şey Faust'un Prenslere kadar ulaşmasıdır. Hiyerarşi oraya kadar temizlendiğinde Mephisto kolaylıkla Prenslerden birisi olabilecektir. Faust ilerledikçe Mephisto'nun sunduğu anlaşmalar daha güçlü bir hâl alır. Etraf karanlık, çarpık bir yapıya bürünür. Artık Cehennem'in derinliklerine neredeyse gelmişlerdir.",
+      "status": "review"
+    },
+    {
+      "id": "sytry",
+      "title": "Prens Sytry'nin pazarlığı (1. Perde'nin sonu)",
+      "body": "Faust Prens Sytry ile karşılaşır. Bir süre savaştıktan sonra Prens onu bağlayarak durdurur. Geçmişi ve geleceği gören Prensler, Mephisto'nun planının farkındadır. Hatta düzende farklılık gerektiğini düşündükleri için bu raddeye gelene kadar kıllarını kıpırdatmamışlardır. Sytry, Faust'a hayatının aşkını vadeder. Karşılığında dönmesini ve bir daha gelmemesini ister. Ona sunulan kadın, çocukluk aşkının tıpatıp aynısıdır. Sarışın saçları, süt beyazı teni ve zarif yapısıyla gerçek gibidir. Faust bu heybetli Prens karşısında galibiyet sağlayamayacağından emindir ve bu raddede Mephisto'ya karşı büyük bir öfke içerisindedir. Sonuç olarak kabul edip geri döner.",
+      "status": "review"
+    },
+    {
+      "id": "donus-ve-melekler",
+      "title": "Dünyaya dönüş, Mikail ve Cennet'in işgali",
+      "body": "Faust onunla döndüğünde sanki kadın vebadan hiç ölmemiş gibidir. Hayali bir geçmiş hazırlanmış ve gerçek gibi önlerine konmuştur. Hâlâ aynı kasabada yaşan Faust, müstakbel karısının ailesini görmeye gittiğinde de aynı tepkiyle karşılaşır. Her şey yolunda gibidir. Wagner ortada yoktur ve Faust da bilimden uzaklaşmıştır. Ta ki eşi aniden kaybolana kadar. Mephisto onu yeniden Cehennem'e çağırıyordur. Faust ona inanmak istemez fakat hamile olduğunu belirttiğinde gerçekle yüzleşmek zorunda kalır.\n\nBu sefer gideceği yol farklıdır. Şeytan anlaşmasıyla bir ruhu Cennet'ten koparmış ve pis amellerine alet etmiş Faust, ilerleyemeden kendini Cennet'in karşısında bulur. Başmelek Mikail Faust'un lanetlendiğini söyler. Düzeni bozmakla suçlar ve cezasını yok oluş hükmünde bulur. Mikail'le savaş başlamadan önce Faust aniden aşağı çekilir ve kendini yeniden Cehennem'de bulur. Fakat bu sefer karşılaştığı kişiler iblis değil, Meleklerdir. İki oluşum birbirine girmiştir.",
+      "status": "review"
+    },
+    {
+      "id": "perde-2",
+      "title": "2. Perde: melekler ve iblisler birlikte düşman",
+      "body": "Tanrı bu düzen bozulmasından hiç mutlu değildir ve toparlanması için Baş Meleklerini Cehennem'e göndermiştir. Lucifer ve Krallardan bir haber alınamamıştır. Metatron'un sesi bu süreçte kilisenin çanı gibi yankılı, boğuk ve yoğun bir sesle yaptığı çağrılarla bize olanları anlatır. Mephisto bu esnada ortalıklarda yoktur.\n\nDüşmanlar melek ve şeytan olmak üzere karışık bir duruma girer. Nihayetinde katların birisinde Lilith'le karşılaşırız. Cehennem'i karıştıran kişinin biz olduğumuzu teyit ettikten sonra işimizin bittiğiyle tehdit ederek ortadan kaybolur. Bir ritüel alanı oluşur ve çocukluk aşkımız ortada belirir. Gerçekten hamiledir. Şişkin karnı hareketlenir, bir yaratık ortaya çıkar ve kocaman grotesk görünümle bize saldırır. Aşkımız ise ortadan kaybolmuştur. İlerledikçe ağlama sesleri duyarız.\n\n*(Bu gelişmeler olduğunda baştan başlamak aynı şeyleri yapmamıza sebep olmayacak. Bunlar dönüm noktaları. Çevresel etkenler baştan başlayınca devam ediyor.)*",
+      "status": "review"
+    },
+    {
+      "id": "beleth",
+      "title": "Beleth, Gretchen görünümüyle",
+      "body": "Sonraki savaş Beleth iledir fakat Gretchen görünümüyledir. İllüzyon, saplantı ve ihanet üzerinden savaş yapılır. Faust güç olarak zorlanır ve ona vurmak istemez. Nihayetinde Mephisto araya girip Gretchen'in boynunu kırmak zorunda kalır. Faust artık sadece öldürmek istiyordur.",
+      "status": "review"
+    },
+    {
+      "id": "final",
+      "title": "Mephisto, Gabriel ve iki son",
+      "body": "Sonraki dövüş Mephisto iledir. Fakat orada işini bitiremiyoruz. Bize yeniden amacımızı hatırlatıyor. Ardındaki odada parıldayan bir parçayı tam alacağımızda Lilith yeniden karşımıza çıkıyor. Parçayı alıp gidiyor. Sonraki karşılaşmamızda Lilith ve Gabriel dövüşüyor ve Gabriel galip oluyor. Gabriel'i yendikten sonra parçaya nihayet kavuşuyoruz. Sonucunda Mephisto'yla savaşacak mıyız yoksa parçayı alıp gerçekten Tanrılaşacak mıyız?\n\n**Son A:** Bir sonraki odaya girip dövüşürseniz Mephisto ölüyor. Faust lanetlenip Prenslerden birisi oluyor(??).\n\n**Son B:** Zindandan çıkar ve parçayı prototipe takarsanız Mephisto ruhunuzu ele geçiriyor ve asıl planına şimdi başlayacağını belirterek ekran kararıyor.",
+      "status": "review"
+    },
+    {
+      "id": "acik-noktalar",
+      "title": "Açık noktalar",
+      "body": "Kaynak belgedeki soru işaretleri ve eksikler:\n\n- Faust'a **fısıldanan cümle** belgede yazılmamış (\"Ona bunu adeta bir ses fısıldar:\" ile bitiyor).\n- Faust'un **kalbi de mekanik mi?** (belgede \"??\").\n- Laboratuvardaki **cam fanuslar** (belgede \"(?)\").\n- Mephisto öldüğünde Faust **gerçekten Prenslerden biri mi oluyor?** (belgede \"(??)\").\n- İki son şimdilik sabit (bkz. Pakt Sistemi › Kararlar).",
+      "status": "idea"
+    }
+  ]
+}

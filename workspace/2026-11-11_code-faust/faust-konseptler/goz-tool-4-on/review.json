@@ -1,0 +1,17 @@
+{
+  "image": "assets/01-6655f66d86.png",
+  "verdict": "partial: lugs at 10, 2 (behind upper loupe) removed, upper loupe glass clear, new lug added at 9; the lug at 8 o'clock was NOT removed, so 4 lugs (12, 9, 8, 6) instead of 3; everything else preserved",
+  "requested": {
+    "everything_else_unchanged": "pass",
+    "top_and_bottom_lugs_kept": "pass",
+    "lug_added_at_9_oclock_centred": "pass",
+    "lugs_removed_at_10_and_2": "pass",
+    "upper_loupe_glass_clear": "pass",
+    "lug_removed_at_8_oclock": "fail",
+    "exactly_three_lugs": "fail"
+  },
+  "preserved": [
+    "design, lens, rings, dials, two loupes, colours, white background, framing"
+  ],
+  "next": "kullanıcı kararı: saat 8'deki lugu kaldıran bir düzenleme daha (yeni onay) ya da elle sil"
+}

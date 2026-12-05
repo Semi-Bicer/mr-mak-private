@@ -1,0 +1,11 @@
+{
+  "prompt": "Image 1 is the design source: \"Doctor Faust's tiered monocle goggle\", a modular multi-tiered mechanical ocular, shown in a 3/4 view. Image 2 is a side-profile drawing of the same device, to be used ONLY as a guide to how the rings step in profile: a narrow front tier carrying the amber lens at the tip, rings stepping outward in diameter toward the back, a toothed brass gear-rack along the side, and a large brass flange at the rear. Do not make the device longer or deeper than it is in image 1: keep the same number of rings and the same overall depth as image 1. Redraw the SAME device from image 1 as a clean strict orthographic SIDE view: an exact 90 degree profile, camera perfectly perpendicular to the lens axis, the lens pointing to the RIGHT edge of the frame, no tilt, no perspective, no 3/4 angle. The camera is on the side of the device opposite the two small swing-away loupes, so the loupes are hidden behind the body and not drawn. Keep the design exactly as in image 1: alternating blackened-iron bands and polished aged-brass rings, the amber-orange glass lens in a brass bezel, the radial clamp arms with small knurled thumb screws seen edge-on, the knurled brass dials on the rim, and the brass lugs at the top and bottom carrying dark brown stitched leather straps with brass buckles and rectangular D-rings, the straps shown as short stubs cut off cleanly (no head, no body). Same colours, same materials, same hand-painted ink-outlined concept-art style as the references. Background: plain pure white, neutral flat even lighting, only a faint soft contact shadow directly under the object. One single object, centred, filling about 80 percent of the frame width. No paper texture, no ink stains, no grey background, no title, no text, no labels, no callouts, no diagrams, no dimension arrows, no exploded parts, no cross-section, no compass symbol, no second view. No glow, no sparks, no steam.",
+  "image_urls": [
+    "https://v3b.fal.media/files/b/0ab20427/xfMohH6skOihDWOXIklBc_ref-main.png",
+    "https://v3b.fal.media/files/b/0ab20428/x6dA9nUh--gQhty6QA7DG_ref-tier2.png"
+  ],
+  "aspect_ratio": "4:3",
+  "resolution": "2K",
+  "num_images": 1,
+  "output_format": "png"
+}

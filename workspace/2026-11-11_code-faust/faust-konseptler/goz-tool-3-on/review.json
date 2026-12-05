@@ -1,0 +1,19 @@
+{
+  "image": "assets/01-df771e198f.png",
+  "verdict": "pass with minor flaws: clean white background, strict dead-on front, design faithful to the reference; strap lugs came out as a 6-lug layout instead of the requested 3, and the 2 o'clock strap stub shows through the upper loupe glass",
+  "requested": {
+    "plain_white_background": "pass",
+    "no_text_or_sheet_elements": "pass",
+    "strict_dead_on_front": "pass",
+    "rear_of_body_hidden_nothing_extends_sideways": "pass",
+    "design_faithful_to_reference": "pass",
+    "two_loupes_on_right": "pass",
+    "short_cut_off_straps": "pass",
+    "three_strap_lugs_only": "fail",
+    "faint_contact_shadow_only": "partial"
+  },
+  "preserved": [
+    "same ring count and depth as the approved side view"
+  ],
+  "next": "kullanıcı kararı: kabul; lug sayısı (3 mü 6 mı) plaka tasarlanırken belirlenecek"
+}

@@ -1,0 +1,22 @@
+{
+  "image": "assets/01-c692cc51f6.png",
+  "verdict": "soft+hard failure (not approved)",
+  "hard": [
+    "mekanik kol karakterin SOL kolunda; kanon: sağ kol"
+  ],
+  "soft": [
+    "arka planda şehir silüeti (düz fon istenmişti)",
+    "kaslı vurgusu zayıf",
+    "bıyık kıvrık değil",
+    "mercek yüze entegre değil"
+  ],
+  "pass": [
+    "saç ve sakal rengi",
+    "tek gözde teleskop lens",
+    "iki mekanik bacak",
+    "kıyafet ve alet kemeri",
+    "tam boy, okunur silüet",
+    "ton ve palet"
+  ],
+  "next": "v2 prompt ile yeniden üretim, kullanıcı onayı bekleniyor"
+}

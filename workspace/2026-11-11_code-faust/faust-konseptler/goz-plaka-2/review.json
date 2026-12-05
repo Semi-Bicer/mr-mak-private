@@ -1,0 +1,19 @@
+{
+  "image": "assets/01-5d6648181d.png",
+  "verdict": "partial/fail on purpose: plate and tool faithful, white background, no text; but the straps do not attach to the plate D-rings (they overlap the plate face, one crosses the opening, the temple tab is empty), the tool shows 5 D-rings instead of 3, and the layout reads side by side rather than as an axial exploded view",
+  "requested": {
+    "plain_white_background": "pass",
+    "no_text_or_labels": "pass",
+    "plate_matches_design_sheet": "pass",
+    "tool_matches_reference": "pass",
+    "loupes_hidden_on_far_side": "pass",
+    "three_straps_top_near_bottom": "pass",
+    "each_strap_connects_matching_lug_to_matching_plate_anchor": "fail",
+    "tool_has_exactly_three_lugs": "fail",
+    "axial_exploded_layout_plate_turned_toward_tool": "partial"
+  },
+  "preserved": [
+    "plate design from the approved sheet"
+  ],
+  "next": "kullanıcı kararı: yeniden üret (yeni onay) ya da bağlantı mantığını yazıyla kartta tarif edip 3B'de çöz"
+}

@@ -1,0 +1,20 @@
+{
+  "image": "assets/01-2eb5531c42.png",
+  "verdict": "partial: clean white background, strict dead-on rear view, invented eyepiece/eye cup is plausible; strap lug count (6) is inconsistent with front/side, two straps overlap the loupes, top knurled wheel missing",
+  "requested": {
+    "plain_white_background": "pass",
+    "no_text_or_sheet_elements": "pass",
+    "strict_dead_on_back": "pass",
+    "rear_flange_and_iron_plate": "pass",
+    "eyepiece_with_leather_eye_cup": "pass",
+    "loupes_on_left_partly_hidden": "pass",
+    "strap_lugs_consistent_with_front_and_side": "fail",
+    "straps_foreshortened_cut_off": "partial",
+    "top_knurled_wheel": "fail",
+    "faint_contact_shadow_only": "partial"
+  },
+  "preserved": [
+    "materials, colours and painting style of the side view"
+  ],
+  "next": "kullanıcı kararı: kabul / kayış sayısını düzeltmek için yeniden üret (yeni onay gerekir)"
+}

@@ -1,0 +1,63 @@
+{
+  "format": "mrmak-card",
+  "version": 1,
+  "template": "research",
+  "title": "Faust: Pakt Sistemi Tasarımı",
+  "summary": "16.10.2026 · Code:Faust. Kaynak: *Faust_ Pact System Design.docx* (İngilizce), 11.11.2026'da Türkçeye çevrildi.\n\nÇeviri notları: slot adları çevrildi, İngilizce karşılıkları parantezde (Strike → Vuruş, Special → Özel, Rite I/II → Ayin I/II, Step → Adım). Pakt adları (Riposte Oath vb.) çalışma adı olarak İngilizce bırakıldı. Terimler GDD'nin pakt özetiyle uyumlu tutuldu.",
+  "items": [
+    {
+      "id": "degerlendirme",
+      "title": "Değerlendirme",
+      "body": "Fikir güçlü: her odanın sonunda Cennet'ten ya da Cehennem'den gelen bir teklif, Faust temalı bir rogue-lite için doğru çekirdek döngü ve pazarlık temasına mekanik bir beden veriyor. Üç değişiklik onu lore'a oturtuyor ve Hades'ten ayırıyor.\n\n- **1. Perde'de yalnızca iblisler, melekler 2. Perde'de katılır.** Lore'da Faust lanetlenip Cennet Cehennem'i işgal edene kadar hiçbir melek ortada yoktur. Melek havuzunu bu dönüm noktasında açmak, işgali yalnızca ara sahnelerde değil, her run'da hissettirir.\n- **İblisler satar, melekler bağlar.** İblis paktı ham güç verir ve bir bedel ister. Melek lütfu ise tutulması gereken bir yemin karşılığında koşullu güç verir. İki sözleşme biçimi, seçime \"daha iyi sayıyı seç\"in ötesinde gerçek bir ağırlık katar.\n- **Ret gerçek bir seçenektir.** Faust ruhun yalnızca beyin olduğuna inanır. İki tarafa da hayır demek, onun kendi para biriminde ödeme yapmalı: bilim, hurda ve Wagner'in malzemeleri. Böylece \"oyuncuya kalmış\" bir seçim, atlama düğmesi olmaktan çıkıp anlamlı bir karara dönüşür.\n\nTek bir Lanet (Damnation) göstergesi hepsini birbirine bağlar. Her pakt, Faust'u Mephisto'nun ihtiyaç duyduğu \"neredeyse düşmüş\" duruma yaklaştırır; lore'daki gizli plan tam olarak budur.",
+      "status": "review"
+    },
+    {
+      "id": "uc-cevap",
+      "title": "Bir teklife üç cevap",
+      "body": "Her teklif ekranında üç cevap vardır: Cehennem'le imzala, Cennet'e yemin et ya da reddet ve kendi ellerine güven.\n\n|  | İblis paktı | Melek lütfu | Ret |\n|---|---|---|---|\n| Ne zaman var | Oyunun tamamında | 2. Perde'den itibaren | Her zaman |\n| Ne kazandırır | Güçlü, anında güç | Yemin tutuldukça büyüyen güç | Hurda ve küçük bir mekanik geliştirme |\n| Bedeli | Bir bedel: Lanet, bazı paktlarda ek bir dezavantaj | Bir yemin: bu run boyunca bozulmaması gereken bir kural | Geri çevrilen güç |\n| Başarısızlık durumu | Yok; bedel baştan ödenir | Yemini bozarsan lütuf bir sonraki tapınağa kadar söner | Yok |\n| Fantezi | Ruhunun parçalarını satmak | Lanetlenmiş bir adamın kefareti | Ne Tanrı'ya ne şeytana ihtiyaç duyan bilim insanı |\n| Ses | İblis; noter Mephisto | Başmelek; arkada Metatron'un çanı | Faust'un kendi iç sesi |\n\n**Bedeller** okunaklı kalır: her pakt Lanet bedelini mühür (1 ila 3) olarak gösterir; yalnızca üst kademe paktlar daha az iyileşme ya da bir sonraki boss'ta uyanan bir lanet gibi ek bir dezavantaj getirir.\n\n**Yeminler**, HUD'ın takip edebileceği kısa kurallardır; örneğin \"2 saniye içinde iki kez dash atma\" ya da \"canın asla yarının altına düşmesin\". Tutulan yeminler her odada bir Lütuf yığını (Grace stack) ekler; böylece melek gücü run'ın sonuna doğru yükselirken iblis gücü başta öne çıkar.",
+      "status": "review"
+    },
+    {
+      "id": "patronlar",
+      "title": "Patronlar",
+      "body": "Patronlar, teklif veren adlı güçlerdir: 1. Perde'de altı iblis, 2. Perde'de dört başmelek. Her biri tek bir oyun tarzına sahiptir; böylece oyuncular bir isim etrafında build kurmayı öğrenir.\n\n**İblisler Faust'a neden yardım eder?** Lore, Cehennem siyasetini bir taht oyunu olarak anlatır. Her patron, Faust üstündeki ya da yanındaki rakibi öldürdüğünde kazanan bir lorddur; bu yüzden güç ödünç verirler ve niyetlerini gizlerler. Mephisto noterdir: her pakt onun defterine yazılır ve lore'da dendiği gibi, Faust derine indikçe teklifleri güçlenir.\n\n**Melekler lanetli bir adama neden yardım eder?** Mikail Faust'u mahkûm eder, ama her başmelek düzenin nasıl onarılacağı konusunda aynı fikirde değildir. Lütuf sunanlar, Faust'un bozduğu şeyi geri almasını ister: Cennet'ten kopardığı ruhu. Mikail ve Gabriel asla teklif vermez; yargıç ve boss olarak kalırlar.\n\nİsimler Ars Goetia'dan alındı; Sytry ve Beleth lore'da zaten geçiyor. Rütbeler lore'daki sırayı izler.\n\n| Patron | Rütbe | Perde | Oyun tarzı | Neden o |\n|---|---|---|---|---|\n| Furcas | Şövalye | 1 | Karşı saldırı ve parry | Goetia'daki tek Şövalye; bir düellocunun ilk teklifi |\n| Marbas | Başkan | 1 | Veba: biriken çürüme hasarı | Mekanik sanatları öğretir ve hastalık yayar; Faust'un sevgilisini öldüren vebayı hatırlatır |\n| Malphas | Başkan | 1 | Yapılar: taret ve tuzaklar | Kule inşa eden; steampunk laboratuvara uyar |\n| Furfur | Kont | 1 | Düşmanlar arasında zincirlenen şimşek | Fırtınaların lordu; lore'un açılış sahnesi bir fırtına |\n| Andras | Markiz | 1 | Nifak: düşmanlar birbirine düşer | Kavga tohumları eker; Cehennem'deki iç çekişmeyi yansıtır |\n| Stolas | Prens | 1 | Yıldız haritaları: takımyıldızlardan zamanlı buff'lar | Astronomi öğretir; GDD'deki astroloji sistemine bağlanır |\n| Raphael | Başmelek | 2 | İyileştirme ve kalkan | Şifacı; yeminler canı korur |\n| Uriel | Başmelek | 2 | Kutsal ateş, yanma ve ışık alanları | Tanrı'nın alevi; yeminler saldırganlığı ödüllendirir |\n| Azrael | Başmelek | 2 | İnfaz: yaralı düşmanları bitirme | Ölüm meleği; ölümden sürekli dönen bir adama yakışır |\n| Raguel | Başmelek | 2 | Misilleme: saldıranı cezalandırma | Melekler arasındaki adalet; yeminler kaçmayı yasaklar |\n\nSytry ve Beleth bilerek havuzun dışında bırakıldı. Onların teklifleri hikâye anlarıdır: Sytry'nin pazarlığı 1. Perde'yi bitirir, Beleth Gretchen'in yüzünü takar.",
+      "status": "review"
+    },
+    {
+      "id": "teklif-akisi",
+      "title": "Teklif akışı",
+      "body": "Her oda bir teklifle biter: oyuncu bir sonraki kapıyı üzerindeki mühre (sigil) göre seçer, odayı temizler ve o patron üç kart sunar.\n\nKapı seçimi kararın yarısıdır (Hades'teki gibi); böylece oyuncular istedikleri patronlara yönelir. Mühürlü bir kapı, elit bir dövüş ve daha yüksek kademeli bir teklif demektir.\n\n**Kademeler Cehennem'in rütbelerini izler.** Her kartın gücünü ve bedelini belirleyen bir kademesi vardır.\n\n| Kademe | Mühür | Nerede görünür |\n|---|---|---|\n| Alt (Lesser) | 1 | Her katta |\n| Orta (Greater) | 2 | İlk Başkan öldükten sonra |\n| Üst (Sovereign) | 3 | İlk Kont öldükten sonra; lore'daki geri dönüşün olmadığı nokta |\n\nTeklif başına üç kart, seçimi hızlı tutar. Ret düğmesi her zaman dördüncü seçenektir, asla bir kart değildir; böylece hep görünür kalır.",
+      "status": "review"
+    },
+    {
+      "id": "slotlar",
+      "title": "Slotlar ve kombinasyonlar",
+      "body": "Paktlar GDD'deki kontrollere bağlanır ve her slota bir pakt girer; yani dolu bir slot için gelen yeni teklif bir takas kararıdır.\n\n| Slot | Tuş | Bir paktın neyi değiştirdiğine örnek |\n|---|---|---|\n| Vuruş (Strike) | Sol tık | Basit saldırı patronun etkisini uygular |\n| Özel (Special) | Sağ tık, basılı tut | Şarjlı saldırı etkiyi ve daha geniş bir alan kazanır |\n| Ayin I (Rite I) | `Q` | İlk yeteneği değiştirir ya da dönüştürür |\n| Ayin II (Rite II) | `E` | İkinci yeteneği değiştirir ya da dönüştürür |\n| Adım (Step) | `Boşluk` | Dash arkasında bir etki bırakır |\n| Pasifler | — | Sınırsız; ilk kattan sonraki tekliflerin çoğu buraya düşer |\n\n**Kutsal olmayan ittifaklar (Unholy alliances).** İki iblisin paktına birlikte sahip olmak, Hades'in ikili boon'ları gibi ikisini de gerektiren bir pakt açabilir. Örnek: Furfur ve Marbas, zincirlendiği her düşmana çürüme yayan şimşek verir.\n\n**Sapkınlıklar (Heresies).** 2. Perde'den itibaren bir iblis paktı ile bir melek lütfunu birlikte taşımak, iki tarafın yasak birleşimi olan bir sapkınlık açabilir. En güçlü kademedir ve iki ordunun Cehennem'de çarpıştığı hikâyeyi yansıtır. Birini imzalamak 3 Lanet ekler ve tüm aktif yeminleri anında bozar; bu yüzden run'ın sonunda bilinçli bir kumardır.",
+      "status": "review"
+    },
+    {
+      "id": "lanet",
+      "title": "Lanet (Damnation)",
+      "body": "Lanet, her iblis mührünün doldurduğu, run boyunca süren bir göstergedir. \"Ne kadar güç alayım?\" sorusunu \"Cehennem beni ne kadar çabuk bulsun?\" sorusuna çevirir.\n\n- **Cehennem seni fark eder.** Lore'da her öldürme bir üst rütbe tarafından hissedilir. Daha yüksek Lanet, daha yüksek rütbelerin Faust'u daha erken avlaması demektir: erken odalarda elit Şövalyeler, bir Başkan'ın zihin oyunlarının (ilk fısıltılar Gretchen'in sesiyle gelir) daha erken başlaması.\n- **Eşikler güç de baskı da getirir.** Örnek kesim noktaları 5, 10 ve 15 mühür. Her biri daha yüksek bir pakt kademesi açar ve run'a bir avcı ya da lanet ekler.\n- **Melekler de bunu okur.** 2. Perde'de başmelekler çok lanetlenmiş bir Faust'a daha az lütuf sunar; Raphael, bir paktı kaldırma karşılığında mühür silebilir.\n- **Ret Lanet'i ne düşürür ne artırır.** Ret Lanet'i sabit tutar; dikkatli bir oyuncu eşiğin altında bu şekilde kalır.\n\n**Sonlarla bağlantı.** Lore'un son seçimi, Mephisto'yu öldürmek (ardından Faust lanetlenir ve Prens olur) ile parçayı prototipe takmak (Mephisto ruhunu alır) arasındadır. İki son şimdilik sabit kalır ve Lanet onları değiştirmez.",
+      "status": "review"
+    },
+    {
+      "id": "laboratuvar",
+      "title": "Run'lar arasında, laboratuvarda",
+      "body": "Laboratuvar hub'ı, paktları ölümler arasında kişisel tutar ama kalıcı güce çevirmez.\n\n- **Mephisto'nun defteri.** Faust'un imzaladığı her paktın kaydı. Bir paktı ilk kez imzalamak o patronun lore satırlarını açar; bir patronun lütfunu tekrar tekrar kazanmak, sonraki run'da onun ilk çıkma ihtimalini artırır.\n- **Rütbelerin kilidi.** Bir rütbenin patronları, Faust o rütbeden bir lordu bir kez öldürdükten sonra havuza girer. Böylece lore'daki \"teklifler derinlikle güçlenir\" satırı kelimesi kelimesine doğru olur.\n- **Mühür mumu.** Seçilen bir patronun teklifini ilk odada zorlayan, hatıra eşyası tarzında bir eşya; oyuncular build planlayabilir.\n- **Wagner'in tezgahı.** Retlerden gelen hurda GDD'deki craft sistemini besler: 1 ve 2 tuşları için kullanılabilir eşyalar ve Faust'un kolu ve bacakları için kalıcı mekanik geliştirmeler. Yolun devamını bilen Wagner, sonraki katta hangi patronların beklediğine dair ipuçları satar.",
+      "status": "review"
+    },
+    {
+      "id": "ornek-paktlar",
+      "title": "Örnek paktlar",
+      "body": "On örnek teklif, aralığı gösterir; tüm sayılar ayar için başlangıç noktalarıdır. Pakt adları şimdilik İngilizce çalışma adlarıdır.\n\n| Ad | Kimden | Slot | Etki | Bedel |\n|---|---|---|---|---|\n| Riposte Oath | Furcas | Vuruş | Vurulduktan sonraki 0,3 sn içinde yapılan vuruş iki kat hasar verir | 1 mühür |\n| Black Bile | Marbas | Vuruş | Vuruşlar Çürüme biriktirir; 5 yığında düşman patlar ve 2 yığın yayar | 1 mühür |\n| Brass Sentinel | Malphas | Ayin I | `Q`, 8 sn boyunca ateş eden bir taret kurar | 2 mühür |\n| Storm Vein | Furfur | Adım | Dash, üzerinden geçen düşmanları çarpan yüklü bir tel bırakır | 1 mühür |\n| Whispered Grudge | Andras | Özel | Şarjlı vuruş bir düşmanı işaretler; yakındaki düşmanlar 4 sn boyunca ona saldırır | 2 mühür ve iyileştirme eşyaları %25 daha az iyileştirir |\n| Wandering Star | Stolas | Pasif | Her 3. odada bir takımyıldız, o oda için rastgele bir buff verir | 2 mühür |\n| Balm of Tobias | Raphael | Pasif | Her odada bir kalkan kazan; her Lütuf yığınında büyür | Yemin: canın asla yarının altına düşmesin |\n| Pillar of Fire | Uriel | Ayin II | `E` yanan zemin bırakır; yanma Lütuf ile büyür | Yemin: bir odaya girdikten sonraki 3 sn içinde bir vuruş isabet ettir |\n| Final Ledger | Azrael | Vuruş | Canı %15'in altındaki düşmanlar infaz edilir | Yemin: her odayı 45 sn içinde temizle |\n| Plague Saint | Marbas ve Uriel | Sapkınlık | Çürüme, patlarken kutsal ateşe dönüşür | 3 mühür, tüm yeminleri bozar |",
+      "status": "review"
+    },
+    {
+      "id": "kararlar",
+      "title": "Kararlar",
+      "body": "**16.10.2026'da kararlaştırıldı:**\n\n- \"Her tur\", her oda demektir: temizlenen her oda bir teklifle biter.\n- Melekler şimdilik 1. Perde'ye girmez.\n- Mikail ve Gabriel lore'un öngördüğü gibi kalır: Faust'u yargılar ve onunla savaşırlar, asla teklif vermezler.\n- İki lore sonu şimdilik sabit kalır.\n\n**11.11.2026'da eklendi:**\n\n- **İsim:** \"Sitri\" yazımı projede **Sytry** olarak birleştirildi.\n- **Tuşlar:** Slot tuşları GDD'ye göre sabit: `E` = Ayin II, NPC etkileşimi `F`.\n- **Dil:** Bu belge Türkçeye çevrildi.",
+      "status": "done"
+    }
+  ]
+}

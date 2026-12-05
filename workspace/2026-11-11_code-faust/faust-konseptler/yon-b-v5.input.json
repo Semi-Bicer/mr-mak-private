@@ -1,0 +1,12 @@
+{
+  "prompt": "Image 1 is the character, Faust. Image 2 is the approved monocle device and image 3 is the approved brass eye-socket plate. Keep EXACTLY the same character, pose, camera, framing, proportions, costume, leather apron, belt and tools, goggles resting on his chest, colours, linework, painterly comic style, mechanical right arm and mechanical legs, human left arm, hair, moustache, beard and plain light-grey background. Change ONLY his eyes, as follows. (1) The eye on the RIGHT side of the image (his left eye) currently carries a brass plate on the brow and a telescope tube: REMOVE both completely. Restore a normal human eye with normal skin and a normal eyebrow there, with no metal at all on that side of the face. (2) The eye on the LEFT side of the image (his right eye) must now carry the new device from images 2 and 3: the brass riveted eye-socket plate of image 3 permanently bolted to the skin around that eye (over the brow arch, along the cheekbone and out toward the temple), and in front of it the compact tiered monocle of image 2 (stacked blackened-iron and brass rings, amber lens, small knurled dials, the two small swing-away loupes folded in on the nose side), held by three short dark brown stitched leather straps that run from the monocle's three D-ring lugs (top, temple side, bottom) back to the plate's three tabs. The monocle points straight forward out of his face, in the direction he is facing; it does not stick out sideways. It is compact: about as wide as his eye socket with the brow, roughly one third of the width of his face, and no deeper than it is wide. His human eye sits behind it. The face identity, expression, moustache and beard stay unchanged. No other changes. No text, no labels, no extra devices, no glow.",
+  "image_urls": [
+    "https://v3b.fal.media/files/b/0ab206f7/j7JChBvdOqp_Rq2PZgMdw_faust-yon-b-v4-01.png",
+    "https://v3b.fal.media/files/b/0ab206f7/P48m5b2d8SjD33AJ51Awz_01-6655f66d86.png",
+    "https://v3b.fal.media/files/b/0ab206f8/8G9Opn8Wg_3XrXoaIhyFi_plate-front.png"
+  ],
+  "aspect_ratio": "auto",
+  "resolution": "2K",
+  "num_images": 1,
+  "output_format": "png"
+}

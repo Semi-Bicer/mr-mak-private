@@ -1,0 +1,19 @@
+{
+  "image": "assets/01-ceb0bf3e60.png",
+  "verdict": "faithful edit of v4: pass; strict-front A-pose: fail. Plate is on the correct eye (image left) with the human eye in the aperture, telescope and old plate removed, white background; but the v4 three-quarter pose was kept (body and head turned, feet at different angles, arms hanging close to the body, palms not facing camera)",
+  "requested": {
+    "plate_on_image_left_eye_human_eye_in_aperture": "pass",
+    "telescope_and_old_plate_removed_other_eye_plain": "pass",
+    "no_monocle_no_straps": "pass",
+    "pure_white_background_no_ground_shadow": "pass",
+    "identity_costume_mechanical_limbs_preserved": "pass",
+    "mechanical_arm_on_image_left": "pass",
+    "strict_front_view": "fail",
+    "a_pose_arms_45_degrees_palms_forward": "fail",
+    "feet_equal_angle_toes_forward": "fail"
+  },
+  "preserved": [
+    "v4 pose, camera, costume, mechanical limbs, hair, moustache, beard"
+  ],
+  "next": "kullanıcı kararı: katı önden A-poz için bir deneme daha (bu görsel taban, pozu değiştirmeye zorlayan dil)"
+}

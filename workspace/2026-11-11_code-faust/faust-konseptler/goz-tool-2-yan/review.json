@@ -1,0 +1,18 @@
+{
+  "image": "assets/01-1b9ba2abd1.png",
+  "verdict": "pass with minor flaws: clean white background, strict 90 degree profile, stepped tiers read as a telescope; top strap is a scruffy loop, strap ends have smear artifacts",
+  "requested": {
+    "plain_white_background": "pass",
+    "no_text_or_sheet_elements": "pass",
+    "strict_side_profile_lens_right": "pass",
+    "stepped_tiers_readable": "pass",
+    "design_faithful_to_reference": "pass",
+    "loupes_hidden_behind_body": "pass",
+    "short_cut_off_straps": "partial",
+    "faint_contact_shadow_only": "partial"
+  },
+  "preserved": [
+    "same ring count and overall depth as the reference main view"
+  ],
+  "next": "back view (3/3) uses the main crop and this side view as references"
+}
